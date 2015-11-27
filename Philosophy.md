@@ -11,6 +11,6 @@
 - Test driven
 
 ## TODO
-- [ ] 创建 Management Repo, 并启用 Wiki
+- [x] 创建 Management Repo, 并启用 Wiki
 - [ ] 创建 Philosophy, Vision & Objectives 等宪章性页面
 - [ ] 创建 Roadmap 和待办 Issues
