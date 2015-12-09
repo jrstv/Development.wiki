@@ -1,7 +1,5 @@
 Welcome to the JRs’TV Management wiki!
 
-# Home
-
 ## General
 
 - [Philosophy](Philosophy)

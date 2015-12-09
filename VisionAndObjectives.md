@@ -1,4 +1,4 @@
-# Vision and Objectives
+Vision and Objectives.
 
 ## Vision
 
