@@ -4,6 +4,9 @@ Welcome to the JRs’TV Management wiki!
 
 - [Philosophy](Philosophy)
 - [Repo Guideline](RepoGuideline)
+
+## Objective
+
 - [Vision and Objectives](VisionAndObjectives)
 
 ## Roadmap
