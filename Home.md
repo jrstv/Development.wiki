@@ -3,7 +3,7 @@ Welcome to the JRs’TV Development wiki!
 ## General
 
 - [Vision and Objectives](VisionAndObjectives)
-- [Roadmap of Dec. 2015](Roadmap-1512)
+- [Roadmap of Dec. 2015](Roadmap-15.12)
 
 ## Development
 
