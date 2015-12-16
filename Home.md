@@ -7,6 +7,7 @@ Welcome to the JRs’TV Development wiki!
 
 ## Development
 
+- [KurentoSetup](KurentoSetup)
 
 ## Meta rules
 
