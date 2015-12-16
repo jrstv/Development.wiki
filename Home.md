@@ -1,14 +1,14 @@
-Welcome to the JRs’TV Management wiki!
+Welcome to the JRs’TV Development wiki!
 
 ## General
 
+- [Vision and Objectives](VisionAndObjectives)
+- [Roadmap of Dec. 2015](Roadmap-1512)
+
+## Development
+
+
+## Meta rules
+
 - [Philosophy](Philosophy)
 - [Repo Guideline](RepoGuideline)
-
-## Objective
-
-- [Vision and Objectives](VisionAndObjectives)
-
-## Roadmap
-
-- [Roadmap of Dec. 2015](Roadmap1512)
