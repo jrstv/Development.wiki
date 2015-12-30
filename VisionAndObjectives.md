@@ -2,7 +2,7 @@ Vision and Objectives.
 
 ## Vision
 
-创作类似 Google Hangouts 的环聊直播平台。基于微信的交互设计：以视频通讯为核心，直播在朋友圈中进行。在建设过程中，同时创建基于 WebRTC/RTP/RTMP/HLS 混合的第二代视频交付和加速体系。
+创作类似 Google Hangouts 的环聊直播平台。基于微信的交互设计：以 Recents 为中心，视频通讯在左，直播在朋友圈中进行。在建设过程中，同时创建基于 WebRTC/RTP/RTMP/HLS 混合的第二代视频交付和加速体系。
 
 ## Objectives
 
