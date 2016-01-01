@@ -8,6 +8,7 @@ Welcome to the JRs’TV Development wiki!
 ## Development
 
 - [KurentoSetup](KurentoSetup)
+- [GStreamer](GStreamer)
 
 ## Meta rules
 
